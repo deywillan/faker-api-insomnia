@@ -4,7 +4,7 @@ name: FakerAPI
 meta:
   id: wrk_65fd5a3227f04de9b7a892eaf88734b6
   created: 1773668352193
-  modified: 1773668399824
+  modified: 1773668786375
   description: ""
 collection:
   - url: https://fakerapi.it/api/v2/companies?_locale=pt_BR
