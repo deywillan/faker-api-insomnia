@@ -1,0 +1,45 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: FakerAPI
+meta:
+  id: wrk_65fd5a3227f04de9b7a892eaf88734b6
+  created: 1773668352193
+  modified: 1773668399824
+  description: ""
+collection:
+  - url: https://fakerapi.it/api/v2/companies?_locale=pt_BR
+    name: companies
+    meta:
+      id: req_15e290f36464431f88c091299a1a268b
+      created: 1773668352205
+      modified: 1773668370299
+      isPrivate: false
+      description: ""
+      sortKey: -1773668352205
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.4.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_7bd51221486e5ae545c6e6c4cfc1e7a13e963739
+    created: 1773668352203
+    modified: 1773668352203
+environments:
+  name: Base Environment
+  meta:
+    id: env_7bd51221486e5ae545c6e6c4cfc1e7a13e963739
+    created: 1773668352201
+    modified: 1773668352201
+    isPrivate: false
